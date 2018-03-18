@@ -1,0 +1,1 @@
+![Navigation Drawer](https://downloader.disk.yandex.ru/preview/89d6a19ffa271e608702d59c328ca9360225f39f2b5f692321445f9c9f355785/inf/X4HouAKEfTPjQQsYvz4hLgPY60lSsz2tzA5FImbHK3f8-uydRzbJtlUiZlTj81TZsxBTTedruDRoLwR_c1XqPA%3D%3D?uid=0&filename=2018-03-18_18-30-44.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=2048x2048)
